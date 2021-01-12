@@ -3,5 +3,5 @@ We will be simulating the reflection from an array of silicon nanodisks on an ox
 
 ![image](https://drive.google.com/uc?export=view&id=1Z8mFm2jPFT5rTqSqtdD_-RD8d0Z9LzTS)
 
-
+![](https://raw.githubusercontent.com/dorianherle/MC_Grating_Python/main/wiki/Nano-pillar-array.png)
 Hi 
